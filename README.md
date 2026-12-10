@@ -11,7 +11,7 @@
 > 一个功能完善、支持 AI 驱动的 Telegram 双向聊天机器人，专为提升用户与管理员之间的沟通效率和安全性而设计。
 
 
-<h2 align="center">🤝 赞助商</h2>
+<h2 align="center">🤝 特别感谢</h2>
 
 <table>
 <tr>
