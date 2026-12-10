@@ -10,6 +10,12 @@
 
 > 一个功能完善、支持 AI 驱动的 Telegram 双向聊天机器人，专为提升用户与管理员之间的沟通效率和安全性而设计。
 
+| | | |
+| :---: | :--- | :---: |
+| <img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="64" alt="KFCHost"> | **[KFCHost](https://kfchost.com/center/routeflex)** · 赞助商<br>**东京出发，回国不绕路。**<br>日本 VPS · RouteFlex 回国路径随心切，按省市、按运营商选路 | [![去看看](https://img.shields.io/badge/%E5%8E%BB%E7%9C%8B%E7%9C%8B-%E2%86%92-1f3a5f?style=for-the-badge)](https://kfchost.com/center/routeflex) |
+| <img src="assets/sponsors/rfchost.svg" width="120" alt="RFCHost"> | **[RFCHost](https://rfchost.com/)** · 赞助商<br>**从这里，连接世界。**<br>香港 / 美国 / 日本 / 新加坡全球节点，优化网络畅连全球 | [![去看看](https://img.shields.io/badge/%E5%8E%BB%E7%9C%8B%E7%9C%8B-%E2%86%92-0e7a55?style=for-the-badge)](https://rfchost.com/) |
+| <img src="assets/sponsors/po0.svg" width="150" alt="PortChannel Zero"> | **[PortChannel Zero](https://po0.io/)** · 赞助商<br>**企业级 VPS，个人也用得起。**<br>70+ 数据中心，更快、更稳、更安全的云主机 | [![去看看](https://img.shields.io/badge/%E5%8E%BB%E7%9C%8B%E7%9C%8B-%E2%86%92-c2410c?style=for-the-badge)](https://po0.io/) |
+
 ---
 
 ## 📜 目录
