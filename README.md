@@ -13,13 +13,17 @@
 
 <div align="center">
 
-<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>&nbsp;&nbsp;&nbsp;<a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="72" alt="po0"></a>
+<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>
 
-### 数据包也要回家 🏠
+**[KFCHost](https://kfchost.com/center/routeflex)** · 赞助商 — 东京出发，回国不绕路。日本 VPS · RouteFlex 回国路径随心切，按省市、按运营商选路，*Cloud, your way.*
 
-**[KFCHost RouteFlex](https://kfchost.com/center/routeflex)** 日本 VPS 回国随心切 · **[RFCHost](https://rfchost.com/)** 全球优化网络 · **[PortChannel Zero](https://po0.io/)** 企业级 VPS
+<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>
 
-给你的数据包选一条回家的近路：按省市、按运营商，一键切换回国路径。不绕远、不堵车，*Cloud, your way.*
+**[RFCHost](https://rfchost.com/)** · 赞助商 — 从这里，连接世界。香港 / 美国 / 日本 / 新加坡全球节点，优化网络畅连全球。
+
+<a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="72" alt="po0"></a>
+
+**[PortChannel Zero](https://po0.io/)** · 赞助商 — 企业级 VPS，个人也用得起。70+ 数据中心，更快、更稳、更安全的云主机。
 
 </div>
 
