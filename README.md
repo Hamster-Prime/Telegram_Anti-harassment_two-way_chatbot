@@ -11,21 +11,17 @@
 > 一个功能完善、支持 AI 驱动的 Telegram 双向聊天机器人，专为提升用户与管理员之间的沟通效率和安全性而设计。
 
 
-<div align="center">
+| | |
+| :---: | :--- |
+| <a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="96" alt="KFCHost"></a> | **[KFCHost · 赞助商](https://kfchost.com/center/routeflex)**<br>**东京出发，回国不绕路。**<br>日本 VPS · RouteFlex 回国路径随心切，按省市、按运营商选路。*Cloud, your way.* |
 
-<a href="https://kfchost.com/center/routeflex"><img src="https://kfchost.com/center/assets/logo-eN3ROGdZ.png" width="56" alt="KFCHost"></a>
+| | |
+| :---: | :--- |
+| <a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="96" alt="RFCHost"></a> | **[RFCHost · 赞助商](https://rfchost.com/)**<br>**从这里，连接世界。**<br>香港 / 美国 / 日本 / 新加坡全球节点，优化网络畅连全球。 |
 
-**[KFCHost](https://kfchost.com/center/routeflex)** · 赞助商 — 东京出发，回国不绕路。日本 VPS · RouteFlex 回国路径随心切，按省市、按运营商选路，*Cloud, your way.*
-
-<a href="https://rfchost.com/"><img src="assets/sponsors/rfchost.svg" width="126" alt="RFCHost"></a>
-
-**[RFCHost](https://rfchost.com/)** · 赞助商 — 从这里，连接世界。香港 / 美国 / 日本 / 新加坡全球节点，优化网络畅连全球。
-
-<a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="72" alt="po0"></a>
-
-**[PortChannel Zero](https://po0.io/)** · 赞助商 — 企业级 VPS，个人也用得起。70+ 数据中心，更快、更稳、更安全的云主机。
-
-</div>
+| | |
+| :---: | :--- |
+| <a href="https://po0.io/"><img src="https://console.po0.io/templates/lagom2/assets/img/logo/logo_big.1237348440.png" width="96" alt="po0"></a> | **[PortChannel Zero · 赞助商](https://po0.io/)**<br>**企业级 VPS，个人也用得起。**<br>70+ 数据中心，更快、更稳、更安全的云主机。 |
 
 ---
 
